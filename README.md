@@ -4,7 +4,7 @@
 
 **Project team:** Team VisionX  
 **Case study:** HP Power Lab 2.0 — Coastal Vessel Optimization  
-**Repository:** https://github.com/krishnangibehera-dotcom/Bulk-Cargo-Transportation-Optimization.git
+**Repository:** https://github.com/bibekn414/Bulk-Cargo-Transportation-Optimization
 
 ## Table of Contents
 
@@ -279,7 +279,7 @@ These discrepancies are documented transparently rather than silently changing t
 
 **Team VisionX**
 
-- Krishnangi Behera
+- Chidambar Swain
 - Himansu Nahak
 - Tusharkant Gardia
 - Bibek Nayak
