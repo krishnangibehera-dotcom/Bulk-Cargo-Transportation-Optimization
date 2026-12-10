@@ -4,7 +4,7 @@
 
 **Project team:** Team VisionX  
 **Case study:** HP Power Lab 2.0 — Coastal Vessel Optimization  
-**Repository:** 
+**Repository:** https://github.com/krishnangibehera-dotcom/Bulk-Cargo-Transportation-Optimization.git
 
 ## Table of Contents
 
